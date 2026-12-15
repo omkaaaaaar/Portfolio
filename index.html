@@ -4,7 +4,21 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Omkar Patkar | Python Developer &amp; AI/ML Engineer</title>
+    <meta
+      name="description"
+      content="Omkar Patkar, Python developer and AI/ML engineer building REST APIs, backend applications, machine learning pipelines and LLM-powered tools."
+    />
+    <meta property="og:title" content="Omkar Patkar | Python Developer &amp; AI/ML Engineer" />
+    <meta
+      property="og:description"
+      content="Omkar Patkar, Python developer and AI/ML engineer building REST APIs, backend applications, machine learning pipelines and LLM-powered tools."
+    />
+    <meta property="og:url" content="https://omkaaaaaar.vercel.app" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23353535'/%3E%3Ctext x='32' y='38' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EOP%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
@@ -14,8 +28,10 @@
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
-          <li><a href="#experience">Skills</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#certificates">Certificates</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -23,433 +39,353 @@
     <nav id="hamburger-nav">
       <div class="logo">Omkar Patkar</div>
       <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
+        <button class="hamburger-icon" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
           <span></span>
           <span></span>
           <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">About</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Skills</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-          <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </button>
+        <div class="menu-links" id="mobile-menu">
+          <ul>
+            <li><a href="#about" onclick="toggleMenu()">About</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+            <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+            <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+          </ul>
         </div>
       </div>
     </nav>
+
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
+        <img src="./assets/profile-pic.png" alt="Omkar Patkar profile picture" />
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Omkar Patkar</h1>
-        <p class="section__text__p2">Full Stack Developer</p>
+        <p class="section__text__p2">Python Developer &amp; AI/ML Engineer</p>
         <div class="btn-container">
-          <button
-            class="btn btn-color-2"
-            onclick="window.open('./assets/resume.pdf')"
-          >
-            Download CV
-          </button>
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contact Info
-          </button>
+          <a class="btn btn-color-2" href="./assets/resume.pdf" download="Omkar_Patkar_Resume.pdf">Download Resume</a>
+          <a class="btn btn-color-1" href="#contact">Contact Info</a>
         </div>
         <div id="socials-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/omkar-patkar-ab8a74343/'"
-          />
-          <img
-            src="./assets/github.png"
-            alt="My Github profile"
-            class="icon"
-            onclick="location.href='https://github.com/omkaaaaaar'"
-          />
+          <a href="https://www.linkedin.com/in/patkaromkar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <img src="./assets/linkedin.png" alt="LinkedIn profile" class="icon" />
+          </a>
+          <a href="https://github.com/omkaaaaaar" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <img src="./assets/github.png" alt="GitHub profile" class="icon" />
+          </a>
         </div>
       </div>
     </section>
+
     <section id="about">
       <p class="section__text__p1">Get To Know More</p>
-      <h1 class="title">About Me</h1>
+      <h2 class="title">About Me</h2>
       <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
+        <div class="section__pic-container about-pic-container">
+          <img src="./assets/about-pic.png" alt="Omkar Patkar working at a desk" class="about-pic" />
         </div>
         <div class="about-details-container">
           <div class="text-container">
             <p>
-              Skilled in Python, Django, OpenCV, YOLOv8, LangChain & MediaPipe. I enjoy building real-world AI solutions and actively explore tools like Gemini, Claude, and Transformers through hackathons and personal projects.
+              I'm a Python developer and AI/ML engineer with a B.E. in Artificial Intelligence &amp; Data Science (2026). I build REST APIs, backend applications, machine learning pipelines and LLM-powered tools using Django, FastAPI, Scikit-learn, PyTorch and LangChain. I've built a RAG chatbot and a multi-model trading signal system, and led a team of 4 to 1st place among 1,250+ participants in a 24-hour hackathon.
             </p>
           </div>
           <div class="about-containers single-center">
             <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
+              <img src="./assets/education.png" alt="Education icon" class="icon" />
               <h3>Education</h3>
-              <p style="text-align: center;">B.E Artificial Intelligence & Data Science<br />(Pursuing)</p>
+              <p class="education-text">
+                <strong>B.E., Artificial Intelligence &amp; Data Science</strong><br />
+                Konkan Gyanpeeth College of Engineering (University of Mumbai)<br />
+                2022 – 2026, CGPA 7.39
+              </p>
             </div>
           </div>
         </div>
       </div>
-    
-      <!-- GitHub Chart below About -->
+
       <div class="github-contributions-container">
         <p class="section__text__p1">My Recent</p>
-        <h1 class="title">GitHub Contributions</h1>
+        <h2 class="title">GitHub Contributions</h2>
         <div class="calendar-scroll-container">
           <img
             src="https://ghchart.rshah.org/333333/omkaaaaaar"
-            alt="Omkaaaaaar's Github chart"
+            alt="Omkar Patkar's GitHub contribution chart"
             class="calendar-img"
           />
         </div>
       </div>
-    
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
+
+      <a class="arrow-link" href="#skills" aria-label="Go to Skills section">
+        <img src="./assets/arrow.png" alt="" class="icon arrow" aria-hidden="true" />
+      </a>
     </section>
-    
 
-
+    <section id="skills">
+      <p class="section__text__p1">Explore My</p>
+      <h2 class="title">Skills</h2>
+      <div class="skills-grid">
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Java (basic)</span>
+          </div>
+        </div>
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">Backend &amp; APIs</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">Django REST Framework</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">RESTful API design</span>
+            <span class="skill-tag">Pydantic</span>
+          </div>
+        </div>
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">NeonDB</span>
+          </div>
+        </div>
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">ML &amp; Deep Learning</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Regression</span>
+            <span class="skill-tag">Classification</span>
+            <span class="skill-tag">CNNs</span>
+            <span class="skill-tag">RNNs</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">XGBoost</span>
+            <span class="skill-tag">Random Forest</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">YOLOv8</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+          </div>
+        </div>
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">NLP &amp; GenAI</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">NLP (sentiment analysis)</span>
+            <span class="skill-tag">OpenAI API</span>
+            <span class="skill-tag">Ollama (local LLMs)</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">RAG</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">Hugging Face</span>
+          </div>
+        </div>
+        <div class="details-container skills-card">
+          <h3 class="skill-card-title">Tools &amp; DevOps</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Pytest</span>
+            <span class="skill-tag">Jupyter</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">Render</span>
+          </div>
+        </div>
+      </div>
+      <a class="arrow-link" href="#experience" aria-label="Go to Experience section">
+        <img src="./assets/arrow.png" alt="" class="icon arrow" aria-hidden="true" />
+      </a>
+    </section>
 
     <section id="experience">
-      <p class="section__text__p1">Explore My</p>
-      <h1 class="title">Skills</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Frontend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Tailwind</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
+      <p class="section__text__p1">Where I've Worked</p>
+      <h2 class="title">Experience</h2>
+      <div class="experience-list">
+        <article class="details-container experience-card">
+          <div class="experience-header">
+            <div class="experience-role-company">
+              <h3 class="experience-role">Software Development Intern</h3>
+              <p class="experience-company">SR NEXT</p>
             </div>
+            <p class="experience-date">September 2026 – November 2026</p>
           </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Backend Development</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Python</h3>
-                  <p>Experienced</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>LangChain</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Django</h3>
-                  <p>Intermediate</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Fast API</h3>
-                  <p>Basic</p>
-                </div>
-              </article>
+          <p class="experience-tech">Python, Pandas, ML/NLP</p>
+          <ul class="experience-points">
+            <li>Developed an AI-powered Instagram influencer analytics system for content classification, engagement prediction and influencer ranking.</li>
+            <li>Built a dataset of 2,000+ influencers and Instagram pages covering engagement, niche, posting frequency, hashtags, content themes and public contact data.</li>
+            <li>Automated the data pipelines and visualizations behind category insights and influencer ranking.</li>
+          </ul>
+        </article>
+        <article class="details-container experience-card">
+          <div class="experience-header">
+            <div class="experience-role-company">
+              <h3 class="experience-role">Full Stack Developer Intern</h3>
+              <p class="experience-company">AI Variant</p>
             </div>
+            <p class="experience-date">March 2026 – June 2026</p>
           </div>
-        </div>
+          <p class="experience-tech">Java, JavaScript, MySQL, REST APIs, Git</p>
+          <ul class="experience-points">
+            <li>Built and deployed full-stack web applications with a Java backend, JavaScript frontend and MySQL database, including RESTful APIs and database integrations.</li>
+            <li>Debugged and tested features in an agile team, using Git for version control and collaboration.</li>
+          </ul>
+        </article>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
+      <a class="arrow-link" href="#projects" aria-label="Go to Projects section">
+        <img src="./assets/arrow.png" alt="" class="icon arrow" aria-hidden="true" />
+      </a>
     </section>
+
     <section id="projects">
       <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Sales Prediction Model</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/omkaaaaaar/Sales_Predition_Model'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.linkedin.com/posts/omkar-patkar-ab8a74343_%F0%9D%97%A6%F0%9D%97%B5%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%BA%F0%9D%98%86-%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%B1-%F0%9D%97%AC%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF-activity-7362529554189475840-piWd?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFYfACwB9OVj_RpGbp01YZVcfosHeGBU4dM'"
-              >
-                Live Demo
-              </button>
+      <h2 class="title">Projects</h2>
+      <div class="projects-grid">
+        <article class="details-container color-container project-card">
+          <div class="project-content">
+            <p class="project-badge">1st Place · 24-hr International Hackathon</p>
+            <h3 class="project-title">Telemedicine Platform</h3>
+            <ul class="project-points">
+              <li>Led a team of 4 to ship the platform in 24 hours, winning 1st place among 1,250+ participants.</li>
+              <li>Built a RAG chatbot with LangChain and Ollama that answers queries from platform-specific information.</li>
+              <li>Built role-based dashboards for patients, doctors and pharmacists, plus pharmacy inventory search designed for low-bandwidth rural access.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="skill-tag">LangChain</span>
+              <span class="skill-tag">Ollama</span>
+              <span class="skill-tag">RAG</span>
+              <span class="skill-tag">LLM</span>
             </div>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Resume Analyzer</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/omkaaaaaar/resume-ai-insight-hub'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.linkedin.com/feed/update/urn:li:activity:7319744030530011137/?originTrackingId=SfFUdAvNTI6BB1TCvMAkIQ%3D%3D'"
-              >
-                Live Demo
-              </button>
+          <div class="btn-container project-btn-container">
+            <a class="btn btn-color-2 project-btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7438839049349410816/" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>
+          </div>
+        </article>
+
+        <article class="details-container color-container project-card">
+          <div class="project-content">
+            <h3 class="project-title">AI-Powered Multi-Model Quantitative Trading System</h3>
+            <ul class="project-points">
+              <li>Combines FinBERT news sentiment, candlestick patterns and technical indicators (RSI, MACD, Supertrend, ADX) into BUY/SELL/NEUTRAL signals every 60 seconds for a watchlist of 5–8 stocks.</li>
+              <li>Ensemble of 3 AI/quant models with confidence-weighted aggregation, agreement analysis and risk estimation.</li>
+              <li>Real-time OHLCV data from the Zerodha Kite Connect API, with signals stored in SQLite.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">FinBERT</span>
+              <span class="skill-tag">NLP</span>
+              <span class="skill-tag">Kite Connect API</span>
+              <span class="skill-tag">SQLite</span>
             </div>
           </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Subway Surfers Virtual Controller</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/omkaaaaaar/Subway-Surfers-Virtual-Controller'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.linkedin.com/feed/update/urn:li:activity:7317845483870150656/'"
-              >
-                Live Demo
-              </button>
+        </article>
+
+        <article class="details-container color-container project-card">
+          <div class="project-content">
+            <h3 class="project-title">SalesGyan: E-commerce Sales Prediction</h3>
+            <ul class="project-points">
+              <li>ML forecasting pipeline with automated preprocessing and interactive prediction dashboards.</li>
+              <li>Random Forest and XGBoost models, with the pipeline tested using Pytest.</li>
+              <li>Handles CSV/Excel uploads of 10K+ rows with input validation and cut manual sales analysis effort by about 60%.</li>
+            </ul>
+            <div class="project-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">Scikit-learn</span>
+              <span class="skill-tag">XGBoost</span>
+              <span class="skill-tag">Random Forest</span>
+              <span class="skill-tag">Pytest</span>
             </div>
           </div>
-        </div>
+          <div class="btn-container project-btn-container">
+            <a class="btn btn-color-2 project-btn" href="https://github.com/omkaaaaaar/Sales_Predition_Model" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-color-2 project-btn" href="https://www.linkedin.com/posts/omkar-patkar-ab8a74343_%F0%9D%97%A6%F0%9D%97%B5%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%BA%F0%9D%98%86-%F0%9D%97%A7%F0%9D%97%B5%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%B1-%F0%9D%97%AC%F0%9D%97%B2%F0%9D%97%AE%F0%9D%97%BF-activity-7362529554189475840-piWd?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAFYfACwB9OVj_RpGbp01YZVcfosHeGBU4dM" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>
+          </div>
+        </article>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
+      <a class="arrow-link" href="#certificates" aria-label="Go to Certificates section">
+        <img src="./assets/arrow.png" alt="" class="icon arrow" aria-hidden="true" />
+      </a>
     </section>
 
     <section id="certificates">
       <p class="section__text__p1">View My</p>
-      <h1 class="title">Certificates</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-    
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/certificate-2.png"
-                alt="Certificate 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Django Certificate</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.udemy.com/certificate/UC-e46dc979-5778-4f0a-bdb4-54f94b42f348/'">
-                View Certificate
-              </button>
-            </div>
+      <h2 class="title">Certificates</h2>
+      <div class="certificates-grid">
+        <article class="details-container color-container certificate-card">
+          <div class="article-container">
+            <img src="./assets/certificate-2.png" alt="Django REST API Bootcamp certificate" class="project-img certificate-img" />
           </div>
+          <h3 class="experience-sub-title project-title">Django REST API Bootcamp (Udemy)</h3>
+          <div class="btn-container">
+            <a class="btn btn-color-2 project-btn" href="https://www.udemy.com/certificate/UC-e46dc979-5778-4f0a-bdb4-54f94b42f348/" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </div>
+        </article>
 
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/certificate-1.png"
-                alt="Certificate 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Python Certificate</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://media.geeksforgeeks.org/courses/certificates/31bcc4ec77009be33877865a88ec2e91.pdf'">
-                View Certificate
-              </button>
-            </div>
+        <article class="details-container color-container certificate-card">
+          <div class="article-container">
+            <img src="./assets/certificate-1.png" alt="Python Bootcamp certificate" class="project-img certificate-img" />
           </div>
-    
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/certificate-2.png"
-                alt="Certificate 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Masters in Gen AI</h2>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.udemy.com/certificate/UC-3ae0933a-6952-4f6c-a315-f8b1c61f3749/'"
-              >
-                View Certificate
-              </button>
-            </div>
+          <h3 class="experience-sub-title project-title">Python Bootcamp (GeeksforGeeks)</h3>
+          <div class="btn-container">
+            <a class="btn btn-color-2 project-btn" href="https://media.geeksforgeeks.org/courses/certificates/31bcc4ec77009be33877865a88ec2e91.pdf" target="_blank" rel="noopener noreferrer">View Certificate</a>
           </div>
-        </div>
+        </article>
+
+        <article class="details-container color-container certificate-card">
+          <div class="article-container">
+            <img src="./assets/certificate-2.png" alt="Masters in Gen AI certificate" class="project-img certificate-img" />
+          </div>
+          <h3 class="experience-sub-title project-title">Masters in Gen AI (Udemy)</h3>
+          <div class="btn-container">
+            <a class="btn btn-color-2 project-btn" href="https://www.udemy.com/certificate/UC-3ae0933a-6952-4f6c-a315-f8b1c61f3749/" target="_blank" rel="noopener noreferrer">View Certificate</a>
+          </div>
+        </article>
       </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
+      <a class="arrow-link" href="#contact" aria-label="Go to Contact section">
+        <img src="./assets/arrow.png" alt="" class="icon arrow" aria-hidden="true" />
+      </a>
     </section>
 
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+      <h2 class="title">Contact Me</h2>
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <a href="mailto:omkarpatkarr@gmail.com">omkarpatkarr@gmail.com</a>
+          <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+          <p><a href="mailto:omkarpatkarr@gmail.com">omkarpatkarr@gmail.com</a></p>
         </div>
         <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p><a href="https://www.linkedin.com/in/omkar-patkar-ab8a74343/" target="_blank">LinkedIn</a></p>
+          <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+          <p><a href="https://www.linkedin.com/in/patkaromkar/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         </div>
       </div>
     </section>
-    
+
     <footer>
       <nav>
         <div class="nav-links-container">
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
-            <li><a href="#experience">Skills</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2024 Omkar Patkar. All Rights Reserved.</p>
+      <p>Copyright &#169; 2026 Omkar Patkar. All Rights Reserved.</p>
     </footer>
-    
-    <!-- GitHub Calendar Styles and Script -->
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/github-calendar/dist/github-calendar-responsive.css"/>
-    <script src="https://unpkg.com/github-calendar"></script>
-    <script>
-      GitHubCalendar(".calendar", "omkaaaaaar", {
-        responsive: true,
-      });
-    </script>
-    
-    <!-- Your custom JS -->
+
     <script src="script.js"></script>
-    </body>
-    </html>
-    
-
-
-
+  </body>
+</html>

@@ -1,14 +1,11 @@
 @media screen and (max-width: 1400px) {
   #profile {
-    height: 83vh;
-    margin-bottom: 6rem;
+    min-height: fit-content;
+    gap: 3rem;
   }
+
   .about-containers {
     flex-wrap: wrap;
-  }
-  #contact,
-  #projects {
-    height: fit-content;
   }
 }
 
@@ -16,88 +13,145 @@
   #desktop-nav {
     display: none;
   }
+
   #hamburger-nav {
     display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    min-height: 12vh;
   }
-  #experience,
-  .experience-details-container {
-    margin-top: 2rem;
-  }
-  #profile,
-  .section-container {
-    display: block;
-  }
-  .arrow {
+
+  .arrow-link {
     display: none;
   }
-  section,
+
+  #profile,
   .section-container {
-    height: fit-content;
+    display: flex;
+    flex-direction: column;
   }
+
   section {
-    margin: 0 5%;
+    width: min(1100px, calc(100% - 4rem));
+    padding: 3rem 0;
   }
+
   .section__pic-container {
     width: 275px;
     height: 275px;
-    margin: 0 auto 2rem;
+    margin: 0 auto 1.5rem;
   }
+
   .about-containers {
     margin-top: 0;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .certificates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .experience-date {
+    white-space: normal;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .skills-grid,
+  .projects-grid,
+  .certificates-grid {
+    grid-template-columns: 1fr;
   }
 }
 
 @media screen and (max-width: 600px) {
-  #contact,
-  footer {
-    height: 40vh;
+  section {
+    width: min(1100px, calc(100% - 2rem));
+    padding: 2.5rem 0;
   }
+
   #profile {
-    height: 83vh;
+    min-height: fit-content;
+    gap: 1.5rem;
     margin-bottom: 0;
   }
+
+  #contact,
+  footer {
+    min-height: fit-content;
+  }
+
   article {
     font-size: 1rem;
   }
+
   footer nav {
     height: fit-content;
     margin-bottom: 2rem;
   }
+
   .about-containers,
   .contact-info-upper-container,
   .btn-container {
     flex-wrap: wrap;
   }
+
   .contact-info-container {
-    margin: 0;
+    margin: 0.5rem;
   }
+
   .contact-info-container p,
   .nav-links li a {
     font-size: 1rem;
   }
+
   .experience-sub-title {
     font-size: 1.25rem;
   }
+
   .logo {
     font-size: 1.5rem;
   }
+
   .nav-links {
     flex-direction: column;
     gap: 0.5rem;
     text-align: center;
   }
+
   .section__pic-container {
-    width: auto;
-    height: 46vw;
+    width: min(275px, 70vw);
+    height: min(275px, 70vw);
     justify-content: center;
   }
+
   .section__text__p2 {
     font-size: 1.25rem;
   }
+
   .title {
     font-size: 2rem;
   }
+
   .text-container {
-    text-align: justify;
+    text-align: left;
+  }
+
+  .menu-links a {
+    font-size: 1rem;
+  }
+
+  .calendar-img {
+    width: 760px;
+  }
+
+  .project-btn-container {
+    justify-content: flex-start;
   }
 }

@@ -1,99 +1,78 @@
-# 💼 Omkar Patkar - Developer Portfolio
+# Omkar Patkar - Developer Portfolio
 
-Welcome to my personal developer portfolio website!  
-It’s a responsive, mobile-friendly site built with **HTML**, **CSS**, and **JavaScript**, showcasing who I am, what I’ve built, and how to connect with me.
+Personal portfolio website for Omkar Patkar, built as a responsive static site with **HTML**, **CSS**, and **JavaScript**.
 
-🔗 **Live Site:** [omkaaaaaar.vercel.app](https://omkaaaaaar.vercel.app)
+**Live site:** [omkaaaaaar.vercel.app](https://omkaaaaaar.vercel.app)
 
------
+## Overview
 
-## 📸 Preview
+This portfolio highlights my work as a Python developer and AI/ML engineer, including backend projects, machine learning systems, LLM-powered tools, experience, and certifications.
 
-![Portfolio Screenshot](./assets/Portfolio.png) <!-- replace with an actual screenshot if available -->
+## Sections
 
------
+- **Hero** - Introduction, resume download, LinkedIn, and GitHub links
+- **About** - Professional summary, education, and GitHub contributions chart
+- **Skills** - Languages, backend/APIs, databases, ML/deep learning, NLP/GenAI, and tools
+- **Experience** - Internship experience at SR NEXT and AI Variant
+- **Projects** - Telemedicine Platform, AI-Powered Multi-Model Quantitative Trading System, and SalesGyan
+- **Certificates** - Django REST API Bootcamp, Masters in Gen AI, and Python Bootcamp
+- **Contact** - Email and LinkedIn
 
-## 🔥 Features
+## Tech Stack
 
-- ⚡ Smooth scroll navigation
-- 📱 Fully responsive layout (Desktop & Mobile)
-- 👨‍💻 About Me + Education Section
-- 🧠 Skills (Frontend & Backend split)
-- 📊 Scrollable GitHub Contributions Graph
-- 💼 Highlighted Projects with Live Demos
-- 🏆 Certificate Section with image previews
-- 📬 Contact Me section with email and LinkedIn
-- 🍔 Hamburger menu for mobile navigation
+| Tech | Purpose |
+|------|---------|
+| HTML5 | Page structure |
+| CSS3 | Styling and layout |
+| JavaScript | Mobile menu interactivity |
+| Vercel | Hosting and deployment |
 
------
+## Project Structure
 
-## 🛠 Tech Stack
-
-| Tech       | Purpose                |
-|------------|------------------------|
-| HTML5      | Page structure         |
-| CSS3       | Styling & layout       |
-| JavaScript | Interactivity / Toggle |
-| GitHubCalendar.js | Contributions graph |
-| Responsive Design | Mobile-first approach |
-
------
-
-## 📂 Folder Structure
+```text
 /assets
-├── profile-pic.png
-├── about-pic.png
-├── project-1.png
-├── project-2.png
-├── certificate-1.png
-├── ...
+  about-pic.png
+  arrow.png
+  certificate-1.png
+  certificate-2.png
+  checkmark.png
+  education.png
+  email.png
+  experience.png
+  github.png
+  linkedin.png
+  profile-pic.png
+  project-1.png
+  project-2.png
+  project-3.png
+  resume.pdf
 index.html
 style.css
 mediaqueries.css
 script.js
 README.md
+```
 
------
+## Featured Projects
 
-## 📜 Certificates
+- **Telemedicine Platform** - Hackathon-winning platform with a LangChain/Ollama RAG chatbot and role-based dashboards.
+- **AI-Powered Multi-Model Quantitative Trading System** - Multi-signal trading system combining FinBERT sentiment, technical indicators, and real-time Kite Connect data.
+- **SalesGyan: E-commerce Sales Prediction** - ML forecasting pipeline with XGBoost/Random Forest models and Pytest-tested preprocessing.
 
-- Advanced Python - Geeks for Geeks 
-- Django REST API - Udemy
-- Python for Beginners - Last Moment Tutions
-*(Update with your actual certificates or links)*
+## Links
 
------
+- **Live Site:** [https://omkaaaaaar.vercel.app](https://omkaaaaaar.vercel.app)
+- **GitHub:** [https://github.com/omkaaaaaar](https://github.com/omkaaaaaar)
+- **LinkedIn:** [https://www.linkedin.com/in/patkaromkar/](https://www.linkedin.com/in/patkaromkar/)
+- **Email:** [omkarpatkarr@gmail.com](mailto:omkarpatkarr@gmail.com)
 
-## 🔗 Links
+## Local Development
 
-- 🔗 **Live Site**: [https://omkaaaaaar.vercel.app](https://omkaaaaaar.vercel.app)
-- 🐱 **GitHub**: [github.com/omkaaaaaar](https://github.com/omkaaaaaar)
-- 💼 **LinkedIn**: [linkedin.com/in/omkar-patkar-ab8a74343](https://www.linkedin.com/in/omkar-patkar-ab8a74343)
-- 📧 **Email**: [omkarpatkarr@gmail.com](mailto:omkarpatkarr@gmail.com)
+This is a static site with no build step.
 
------
+1. Clone the repository.
+2. Open `index.html` in a browser, or serve the folder with any static file server.
 
-## 🚀 Hosting
+## License
 
-Deployed for free on [Vercel](https://vercel.com/), ensuring fast load speeds and smooth deployment with every Git push.
-
------
-
-## 📄 License
-
-This project is open-source under the [MIT License](https://choosealicense.com/licenses/mit/). Feel free to fork and customize it.
-
------
-
-## 🙏 Acknowledgements
-
-- [GitHub Calendar API](https://github.com/IonicaBizau/github-calendar)
-- [Google Fonts - Poppins](https://fonts.google.com/specimen/Poppins)
-- [Flaticon](https://www.flaticon.com/) for icons
-
------
-
-### 💡 Tip
-
-> Want to build your own? Fork this repo and plug in your own content. Let your code do the talking!
-
+This project is open-source under the [MIT License](https://choosealicense.com/licenses/mit/).

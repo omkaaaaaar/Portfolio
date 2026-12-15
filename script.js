@@ -1,15 +1,16 @@
 function toggleMenu() {
   const menu = document.querySelector(".menu-links");
   const icon = document.querySelector(".hamburger-icon");
-  menu.classList.toggle("open");
+  const isOpen = menu.classList.toggle("open");
   icon.classList.toggle("open");
+  icon.setAttribute("aria-expanded", String(isOpen));
+  icon.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+  menu.inert = !isOpen;
 }
 
-// ✅ GitHub Contribution Calendar via working proxy (cors-anywhere)
-GitHubCalendar(".calendar", "omkaaaaaar", {
-  responsive: true,
-  proxy(username) {
-    return fetch(`https://cors.bridged.cc/https://github.com/users/${username}/contributions`)
-      .then((res) => res.text());
-  },
+document.addEventListener("DOMContentLoaded", () => {
+  const menu = document.querySelector(".menu-links");
+  if (menu) {
+    menu.inert = true;
+  }
 });
